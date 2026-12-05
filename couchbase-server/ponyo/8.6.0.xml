@@ -9,17 +9,17 @@
   
   <project name="HdrHistogram_c" path="third_party/HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" groups="kv" />
   <project name="analytics-dcp-client" path="analytics/java-dcp-client" revision="9cb6f6ee463b01f9462c6fbb8829a2fea3468891" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
-  <project name="asterixdb" path="analytics/asterixdb" revision="ea7521cb595a791b255da71241a97715193fe2dd" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
+  <project name="asterixdb" path="analytics/asterixdb" revision="36fb9df8c3c031fe750785a7680d17f18431fae4" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
   <project name="backup" remote="couchbase-priv" revision="8209d71ccc43c794a8f69e557e804d7a8a7e3820" upstream="master" dest-branch="master" groups="backup,notdefault,enterprise" />
-  <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="b4d23aabf9cc9c3fd113393560506003712b2763" upstream="main" dest-branch="main" groups="notdefault,enterprise" />
+  <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="fe96b0fb8819dde8211bc9d9c892449e4661b78a" upstream="main" dest-branch="main" groups="notdefault,enterprise" />
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="ponyo" />
     <annotation name="PRODUCT" value="couchbase-server" />
-    <annotation name="BLD_NUM" value="1061" />
+    <annotation name="BLD_NUM" value="1062" />
     <annotation name="VERSION" value="8.6.0" />
   </project>
-  <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="92e9d4cd657ab5986deb981947edc61b93b4f870" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
-  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="6a7119700fa762a688581a70429ad9a580df83f2" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
+  <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="bd39e9fe0b9b2157cb9cf9fc11a7664e70dbd2bc" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="98776d7f2d414a0eba7f0de932b9d9eb2b676daa" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
   <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="2cd02b8a8cf2cbf9d14e27d8969751f1e5bb3098" upstream="master" dest-branch="master" groups="backup" />
   <project name="cbbs" remote="couchbase-priv" revision="bc1008b4123c210e0b06752435cb28e4bc220094" upstream="master" dest-branch="master" groups="backup,notdefault,enterprise" />
   <project name="cbft" revision="cc70ddfa0262f76bfdb6a49b607a3c7a2cd66c93" upstream="master" dest-branch="master" />
@@ -45,30 +45,30 @@
   <project name="gomemcached" path="goproj/src/github.com/couchbase/gomemcached" revision="a3e93f5d30a1d4d039a359705511d2da73ebf23c" upstream="master" dest-branch="master" groups="backup" />
   <project name="gometa" path="goproj/src/github.com/couchbase/gometa" revision="46f09405b19199360536a15807385cda5b6397b9" upstream="master" dest-branch="master" />
   <project name="goutils" path="goproj/src/github.com/couchbase/goutils" revision="e96fa260fef42508a5ef063dd149b9d8982c4486" upstream="master" dest-branch="master" groups="bsl" />
-  <project name="goxdcr" path="goproj/src/github.com/couchbase/goxdcr" remote="couchbase-priv" revision="12ba9f01c298d1c6af79eb4b8b55322f25f92f4d" upstream="master" dest-branch="master" groups="bsl" />
+  <project name="goxdcr" path="goproj/src/github.com/couchbase/goxdcr" remote="couchbase-priv" revision="91c91429226a0ba2484a54605b0910643f2998e1" upstream="master" dest-branch="master" groups="bsl" />
   <project name="gsl-lite" path="third_party/gsl-lite" remote="couchbasedeps" revision="e1c381746c2625a76227255f999ae9f14a062208" upstream="refs/tags/v0.38.1" dest-branch="refs/tags/v0.38.1" groups="kv" />
   <project name="hebrew" remote="couchbase-priv" revision="c57616b187889a5318688f49817ccaceb9c098b9" upstream="master" dest-branch="master" groups="notdefault,enterprise" />
   <project name="indexing" path="goproj/src/github.com/couchbase/indexing" revision="38fbbfc524abd8d8b1a2e967e450db0f12e3c2db" upstream="master" dest-branch="unstable" groups="bsl" />
-  <project name="kv_engine" revision="73d4817484f57682f7a2bb404a1fc73724711077" upstream="master" dest-branch="master" groups="kv,bsl" />
+  <project name="kv_engine" revision="9365da045f958d7e21782c0e4c8cac8dfe0369c3" upstream="master" dest-branch="master" groups="kv,bsl" />
   <project name="libcouchbase" revision="93bbcb6ac9301cb813ba84216235ec9afcfceb0f" upstream="refs/tags/3.3.19" dest-branch="refs/tags/3.3.19" />
   <project name="logstats" path="goproj/src/github.com/couchbase/logstats" revision="a4bb866fc73dd68a24ad525bc09ff3d1f0c4e712" upstream="master" dest-branch="master" />
-  <project name="magma" remote="couchbase-priv" revision="5a59f7da2eccb2edb35731c56198410d0dd9f739" upstream="master" dest-branch="master" groups="notdefault,enterprise,kv_ee" />
-  <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="09c41b999627cefc7e7f3a1863e6470c79994aeb" upstream="master" dest-branch="master" groups="bsl" />
+  <project name="magma" remote="couchbase-priv" revision="a36042a0f3ddd1738eeb2dace5fbb5dbccb2b2bd" upstream="master" dest-branch="master" groups="notdefault,enterprise,kv_ee" />
+  <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="989d9218934f26e7dcd661df733651fcb6c4b165" upstream="master" dest-branch="master" groups="bsl" />
   <project name="nitro" path="goproj/src/github.com/couchbase/nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" upstream="master" dest-branch="unstable" groups="bsl" />
-  <project name="ns_server" revision="4f23ad98df17ad1ef589406d12cb030b818c9cd8" upstream="master" dest-branch="master" groups="bsl" />
+  <project name="ns_server" revision="1d2132ad9ce3e7c0bde2883e5b5f5f2f3e8ef443" upstream="master" dest-branch="master" groups="bsl" />
   <project name="phosphor" revision="92240155c59fe044f97a8e84ed584f10e82af520" upstream="master" dest-branch="master" groups="bsl,kv" />
   <project name="plasma" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" revision="987c12b91a35d567de46b097fa6480a5e6428f0d" upstream="master" dest-branch="unstable" groups="notdefault,enterprise" />
   <project name="platform" revision="bd3103762cd763240ef23144fb7dae93f7e93114" upstream="master" dest-branch="master" groups="bsl,kv" />
-  <project name="product-metadata" revision="6ec4e54b45d5e5c3a657c38fec5d9b2cac421637" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="127a438a98e38612b4121e018ff8df54c041443d" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
-  <project name="query" path="goproj/src/github.com/couchbase/query" revision="3614fe7825526536a2b9f620f033475e910ff2cf" upstream="master" dest-branch="master" groups="bsl" />
+  <project name="query" path="goproj/src/github.com/couchbase/query" revision="0f56750051662cd17cb36a04af4ac8eec8a098fd" upstream="master" dest-branch="master" groups="bsl" />
   <project name="query-ee" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" revision="273db5da1aa931a44d46510eb6270a1e6d099324" upstream="master" dest-branch="master" groups="notdefault,enterprise" />
   <project name="regulator" path="goproj/src/github.com/couchbase/regulator" remote="couchbase-priv" revision="2a01e02527066a7c3363cfd1525d653e6ebd953a" upstream="main" dest-branch="main" groups="notdefault,enterprise" />
   <project name="server-ui" remote="couchbase-priv" revision="5d91f54df14bad05f4bfa7d290986cc6700192d6" upstream="main" dest-branch="main" groups="notdefault,enterprise" />
   <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" upstream="master" dest-branch="master" groups="kv" />
   <project name="subjson" revision="f59aff509fe0a99f5a0ec240f25a10276d5bb40b" upstream="master" dest-branch="master" groups="bsl,kv" />
   <project name="testrunner" revision="f5761eb67c135f8067b6a32c13f9b3e5fe46c61c" upstream="master" dest-branch="master" />
-  <project name="tlm" revision="36e81948730c0bfb6c6ca1745b6a9fb12664d543" upstream="master" dest-branch="master" groups="bsl,kv">
+  <project name="tlm" revision="13f050d34d67cce0c33f1a83e5913898dbd5c85f" upstream="master" dest-branch="master" groups="bsl,kv">
     <copyfile src="Build.sh" dest="Build.sh" />
     <copyfile src="GNUmakefile" dest="GNUmakefile" />
     <copyfile src="Makefile" dest="Makefile" />
