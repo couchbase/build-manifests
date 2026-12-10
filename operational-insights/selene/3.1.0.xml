@@ -13,7 +13,7 @@
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="selene" />
     <annotation name="PRODUCT" value="operational-insights" />
-    <annotation name="BLD_NUM" value="1175" />
+    <annotation name="BLD_NUM" value="1176" />
     <annotation name="VERSION" value="3.1.0" />
     <annotation name="SERVER_VERSION" value="8.0.5" />
     <annotation name="SERVER_BLD_NUM" value="8.0.5-6731" />
@@ -24,6 +24,7 @@
     <annotation name="PRODUCT_PACKAGE_NAME" value="operational-insights" />
     <annotation name="PRODUCT_VERSION_SUFFIX" value="operational_insights" />
     <annotation name="PRODUCT_LAUNCHER_NAME" value="operational-insights" />
+    <annotation name="PRODUCT_RELOCATED_FROM" value="/opt/enterprise-analytics" />
     <annotation name="COLUMNAR_COMPAT_VERSION" value="3.1.0" />
     <annotation name="MIN_SUPPORTED_COLUMNAR_COMPAT_VERSION" value="2.0.0" />
     <annotation name="MIN_SUPPORTED_COLUMNAR_PROVISIONED_COMPAT_VERSION" value="2.1.0" />
@@ -45,7 +46,7 @@
   <project name="ns_server" revision="6b04903b58e3a2b1623f177d353ea782551915c9" upstream="morpheus" dest-branch="morpheus" groups="bsl" />
   <project name="phosphor" revision="df9f5319f138bbf973f98b8180c80f3c5f95a9d1" upstream="morpheus" dest-branch="morpheus" groups="bsl,kv" />
   <project name="platform" revision="29e0c85facc59761f8d6742eea80d32e5b01ac06" upstream="morpheus" dest-branch="morpheus" groups="bsl,kv" />
-  <project name="product-metadata" revision="c9f5c03598816d6769bc5251cf78aeceea02a4c2" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="f6951c1883c79d0ef94bf9596c987871c623d44f" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
   <project name="query-ui" revision="9c63c6f8fc0d53258fa16139818e558d39fcc4f0" upstream="morpheus" dest-branch="morpheus" groups="bsl" />
   <project name="sigar" revision="b1718d5c99a2bd37d97fe2c96eb0fd33a06461af" upstream="morpheus" dest-branch="morpheus" groups="kv" />
@@ -59,5 +60,5 @@
     <copyfile src="dot-clang-tidy" dest=".clang-tidy" />
     <copyfile src="third-party-CMakeLists.txt" dest="third_party/CMakeLists.txt" />
   </project>
-  <project name="voltron" remote="couchbase-priv" revision="6cc9bb84013f36d9bddef6ef732a9e562722aeaf" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="voltron" remote="couchbase-priv" revision="b872aea8fd5743c833f73ffa9b1f910a246f194c" upstream="master" dest-branch="master" groups="notdefault,packaging" />
 </manifest>
