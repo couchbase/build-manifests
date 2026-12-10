@@ -9,17 +9,17 @@
   
   <project name="HdrHistogram_c" path="third_party/HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" groups="kv" />
   <project name="analytics-dcp-client" path="analytics/java-dcp-client" revision="9cb6f6ee463b01f9462c6fbb8829a2fea3468891" groups="notdefault,enterprise,analytics" />
-  <project name="asterixdb" path="analytics/asterixdb" revision="e6458fe071a028207cfe7c8ad566348acec4bc37" groups="notdefault,enterprise,analytics" />
-  <project name="backup" remote="couchbase-priv" revision="ae878e1842b109910505a05d656b3b120af3733e" groups="backup,notdefault,enterprise" />
+  <project name="asterixdb" path="analytics/asterixdb" revision="f6482d520f15993a634486a1d2a50f06536d49af" upstream="8.5.0" dest-branch="8.5.0" groups="notdefault,enterprise,analytics" />
+  <project name="backup" remote="couchbase-priv" revision="053a3d646faf8170abfb7bee5c5f3680c6698d2a" groups="backup,notdefault,enterprise" />
   <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="23013e67fb16ddae4934d57e20a03ff275fd8aa2" groups="notdefault,enterprise" />
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" groups="notdefault,build">
     <annotation name="RELEASE" value="totoro" />
     <annotation name="PRODUCT" value="couchbase-server" />
-    <annotation name="BLD_NUM" value="1610" />
+    <annotation name="BLD_NUM" value="1611" />
     <annotation name="VERSION" value="8.5.0" />
   </project>
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="3bf06fa545cf55b899d932d4c5a16b64be12d3d7" groups="notdefault,enterprise,analytics" />
-  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="77d444e99c9df9f55531d759f20adbc8e6bd37e6" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="77d444e99c9df9f55531d759f20adbc8e6bd37e6" upstream="8.5.0" dest-branch="8.5.0" groups="notdefault,enterprise,analytics" />
   <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="98383fd588cb515b2ea38398d790e92116757ebb" groups="backup" />
   <project name="cbbs" remote="couchbase-priv" revision="f47c6c989f75748a0c95524c2ebcc19b9afa3f64" groups="backup,notdefault,enterprise" />
   <project name="cbft" revision="ed1b861d9dd25a46ee0413349b6feede1a736e5c" />
@@ -55,7 +55,7 @@
   <project name="magma" remote="couchbase-priv" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" />
   <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="a73afbc416a5876fe764286c0a41a620e3551fd1" groups="bsl" />
   <project name="nitro" path="goproj/src/github.com/couchbase/nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" dest-branch="unstable" groups="bsl" />
-  <project name="ns_server" revision="9aa712b5f10cf3bf944a87f94e4a1ae5ccaa5df6" groups="bsl" />
+  <project name="ns_server" revision="7c3c727d4245f910ae357b0d9463c35b2da0e95b" groups="bsl" />
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv" />
   <project name="plasma" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" dest-branch="unstable" groups="notdefault,enterprise" />
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv" />
