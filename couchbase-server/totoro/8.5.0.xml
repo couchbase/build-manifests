@@ -15,11 +15,11 @@
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" groups="notdefault,build">
     <annotation name="RELEASE" value="totoro" />
     <annotation name="PRODUCT" value="couchbase-server" />
-    <annotation name="BLD_NUM" value="1614" />
+    <annotation name="BLD_NUM" value="1615" />
     <annotation name="VERSION" value="8.5.0" />
   </project>
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="3bf06fa545cf55b899d932d4c5a16b64be12d3d7" groups="notdefault,enterprise,analytics" />
-  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="77d444e99c9df9f55531d759f20adbc8e6bd37e6" upstream="8.5.0" dest-branch="8.5.0" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="18f8b6aae8ebf786eaa3aa2d8bcdd85db2cfd795" upstream="8.5.0" dest-branch="8.5.0" groups="notdefault,enterprise,analytics" />
   <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="98383fd588cb515b2ea38398d790e92116757ebb" groups="backup" />
   <project name="cbbs" remote="couchbase-priv" revision="f47c6c989f75748a0c95524c2ebcc19b9afa3f64" groups="backup,notdefault,enterprise" />
   <project name="cbft" revision="ed1b861d9dd25a46ee0413349b6feede1a736e5c" />
@@ -55,7 +55,7 @@
   <project name="magma" remote="couchbase-priv" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" groups="notdefault,enterprise,kv_ee" />
   <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="a73afbc416a5876fe764286c0a41a620e3551fd1" groups="bsl" />
   <project name="nitro" path="goproj/src/github.com/couchbase/nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" dest-branch="unstable" groups="bsl" />
-  <project name="ns_server" revision="09a8b6247a9acf348d9434fe37a6bec620404f51" groups="bsl" />
+  <project name="ns_server" revision="09a8b6247a9acf348d9434fe37a6bec620404f51" upstream="8.5.0" dest-branch="8.5.0" groups="bsl" />
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" groups="bsl,kv" />
   <project name="plasma" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" dest-branch="unstable" groups="notdefault,enterprise" />
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" groups="bsl,kv" />
@@ -67,7 +67,7 @@
   <project name="server-ui" remote="couchbase-priv" revision="b28b0e3e6c3c1f837f38971ff313b8579fa9953c" groups="notdefault,enterprise" />
   <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" groups="kv" />
   <project name="subjson" revision="1312322bf8a1ff219f80722a67a7f04a24c6f355" groups="bsl,kv" />
-  <project name="testrunner" revision="de72a43bec05ca0d785b96741d38714a807c5f35" upstream="totoro" dest-branch="totoro" />
+  <project name="testrunner" revision="c1580dc14f96750f6eb06d6dac78babad3cba16e" upstream="totoro" dest-branch="totoro" />
   <project name="tlm" revision="976797389d005d0e7452a8dcabc92ad289c0f0bd" groups="bsl,kv">
     <copyfile src="Build.sh" dest="Build.sh" />
     <copyfile src="GNUmakefile" dest="GNUmakefile" />
