@@ -15,15 +15,15 @@
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="totoro" />
     <annotation name="PRODUCT" value="couchbase-server" />
-    <annotation name="BLD_NUM" value="2056" />
+    <annotation name="BLD_NUM" value="2057" />
     <annotation name="VERSION" value="8.5.1" />
   </project>
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="6c7fd4fc1a5a100c7e1b509f647e21b16b3fe8ea" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
   <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="6293699c6f05951bd9d7e8ab897fe574b6786bac" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
   <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="98383fd588cb515b2ea38398d790e92116757ebb" upstream="totoro" dest-branch="totoro" groups="backup" />
   <project name="cbbs" remote="couchbase-priv" revision="22543fb431049d8b886211c782d1f0b6d2aaed8d" upstream="totoro" dest-branch="totoro" groups="backup,notdefault,enterprise" />
-  <project name="cbft" revision="a2f557e065a04f01dc53dac9be6a1e8336e1b2c1" upstream="totoro" dest-branch="totoro" />
-  <project name="cbftx" remote="couchbase-priv" revision="85eed75731f1212ed3183c1324ba5d8639241616" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
+  <project name="cbft" revision="e042f9ad89e4a429670a2a20eac8636bff4e34a9" upstream="totoro" dest-branch="totoro" />
+  <project name="cbftx" remote="couchbase-priv" revision="dc0480443db6ddead56fe8ea25c84f6b19378ed2" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
   <project name="cbgt" revision="0c7e969a5c416f2129c3343447e6312df1036455" upstream="totoro" dest-branch="totoro" />
   <project name="cbsummary" path="goproj/src/github.com/couchbase/cbsummary" revision="4b185fb7d5f0e136755756b8cc3029ec64d51639" upstream="master" dest-branch="master" groups="bsl" />
   <project name="couchbase-cli" revision="571a3812cf2359f18351e65bccf0784fb4ed888d" upstream="totoro" dest-branch="totoro" groups="kv" />
@@ -53,13 +53,13 @@
   <project name="libcouchbase" revision="93bbcb6ac9301cb813ba84216235ec9afcfceb0f" upstream="refs/tags/3.3.19" dest-branch="refs/tags/3.3.19" />
   <project name="logstats" path="goproj/src/github.com/couchbase/logstats" revision="a4bb866fc73dd68a24ad525bc09ff3d1f0c4e712" upstream="totoro" dest-branch="totoro" />
   <project name="magma" remote="couchbase-priv" revision="6c34d9f864e7d4c3cdb76be08474579e872bbde7" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,kv_ee" />
-  <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="1a10d0b4d8ca888d0d1622f5afe2958147a77476" upstream="totoro" dest-branch="totoro" groups="bsl" />
+  <project name="n1fty" path="goproj/src/github.com/couchbase/n1fty" revision="f24bc4da82a0345c50be8467b94e75d7279b5488" upstream="totoro" dest-branch="totoro" groups="bsl" />
   <project name="nitro" path="goproj/src/github.com/couchbase/nitro" revision="fe9f748c807a28680dae737a799ed796d8ad1271" upstream="totoro" dest-branch="unstable" groups="bsl" />
   <project name="ns_server" revision="8a11dbb25d7bb331d6c58333dfac6c3d91d086de" upstream="totoro" dest-branch="totoro" groups="bsl" />
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
   <project name="plasma" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" upstream="totoro" dest-branch="unstable" groups="notdefault,enterprise" />
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
-  <project name="product-metadata" revision="8f86cdea06b5e30c81100ce3031cee12493c3726" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="509687c71b780288826034a4f99904a80bd65ca6" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
   <project name="query" path="goproj/src/github.com/couchbase/query" revision="aa170d5453cb88117d107418712dcd1f999120b8" upstream="totoro" dest-branch="totoro" groups="bsl" />
   <project name="query-ee" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" revision="974f32689aab1da267bfac667a1412e1182b2d3e" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
@@ -67,7 +67,7 @@
   <project name="server-ui" remote="couchbase-priv" revision="c184c46b2324fd2e1e6599aa6350e704985474e2" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
   <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" upstream="totoro" dest-branch="totoro" groups="kv" />
   <project name="subjson" revision="1312322bf8a1ff219f80722a67a7f04a24c6f355" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
-  <project name="testrunner" revision="b507bb1f66e516513d23a6ca3debd6db9cbccf7a" upstream="totoro" dest-branch="totoro" />
+  <project name="testrunner" revision="4ba7dca357c6894653f8f8f12ef87f7617e6a67f" upstream="totoro" dest-branch="totoro" />
   <project name="tlm" revision="976797389d005d0e7452a8dcabc92ad289c0f0bd" upstream="totoro" dest-branch="totoro" groups="bsl,kv">
     <copyfile src="Build.sh" dest="Build.sh" />
     <copyfile src="GNUmakefile" dest="GNUmakefile" />
