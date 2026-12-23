@@ -13,10 +13,10 @@
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="helios" />
     <annotation name="PRODUCT" value="operational-insights" />
-    <annotation name="BLD_NUM" value="1423" />
+    <annotation name="BLD_NUM" value="1424" />
     <annotation name="VERSION" value="3.0.3" />
-    <annotation name="SERVER_VERSION" value="8.0.4" />
-    <annotation name="SERVER_BLD_NUM" value="8.0.4-6414" />
+    <annotation name="SERVER_VERSION" value="8.0.5" />
+    <annotation name="SERVER_BLD_NUM" value="8.0.5-6809" />
     <annotation name="SERVER_RELEASE" value="morpheus" />
     <annotation name="COLUMNAR" value="true" />
     <annotation name="PRODUCT" value="operational-insights" />
@@ -32,7 +32,7 @@
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="2d27d389ae50bf1a452f278eaa6d50bf88e125eb" upstream="8.0.4" dest-branch="helios" groups="notdefault,enterprise,analytics" />
   <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="d6e2ae17342cd13dc266f778a9be7aec8d55580e" upstream="8.0.4" dest-branch="helios" groups="notdefault,enterprise,analytics" />
   <project name="cbas-ui" revision="749513e5fa07b565d5e9344a706ea9ca7465cdb6" dest-branch="master" groups="notdefault,enterprise,analytics" />
-  <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="81a5b0d15e750963b7101a862e02b5f229d4826e" groups="backup" />
+  <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="825c502eb9f7809b649edee95b7d7c942f962e9c" upstream="8.0.5" dest-branch="8.0.5" groups="backup" />
   <project name="cbsummary" path="goproj/src/github.com/couchbase/cbsummary" revision="4b185fb7d5f0e136755756b8cc3029ec64d51639" groups="bsl" />
   <project name="columnar-ui-v1" revision="dcc1d512c9243a4c34add10aa8310d9f4bcc7613" dest-branch="master" groups="notdefault,build,enterprise,analytics" />
   <project name="couchbase-cli" revision="385c95442597acb473a86d4f0ec1067d3667e974" groups="kv" />
@@ -42,16 +42,16 @@
   <project name="golang" remote="couchbaselabs" revision="75692dffa75b7e97468be344f161c290482bd399" groups="kv" />
   <project name="goutils" path="goproj/src/github.com/couchbase/goutils" revision="50a63867412d55ae376416a1baf94126fdfb0609" groups="bsl" />
   <project name="gsl-lite" path="third_party/gsl-lite" remote="couchbasedeps" revision="e1c381746c2625a76227255f999ae9f14a062208" upstream="refs/tags/v0.38.1" dest-branch="refs/tags/v0.38.1" groups="kv" />
-  <project name="kv_engine" revision="662274632e7c96e5347f8fb197b952ec8a6bcc17" upstream="8.0.4" dest-branch="8.0.4" groups="kv,bsl" />
-  <project name="ns_server" revision="50bed7c817b52a92dfe8fb39d5a7868b8ef2ea11" upstream="8.0.4" dest-branch="8.0.4" groups="bsl" />
+  <project name="kv_engine" revision="2e1493f7b909d30a47ee83f521547e72bad8416e" upstream="8.0.4" dest-branch="8.0.4" groups="kv,bsl" />
+  <project name="ns_server" revision="50bed7c817b52a92dfe8fb39d5a7868b8ef2ea11" upstream="8.0.5" dest-branch="8.0.5" groups="bsl" />
   <project name="phosphor" revision="df9f5319f138bbf973f98b8180c80f3c5f95a9d1" groups="bsl,kv" />
   <project name="platform" revision="d62aa33a0288e7dd75f7ec0d417eda8e48d8923d" groups="bsl,kv" />
-  <project name="product-metadata" revision="739e057a1461e69a027bcb2b29147b98decd9be2" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="c19281f4726ba0280075851fefb6b0b87df85dd8" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
   <project name="query-ui" revision="1f1c86dc0c9225e196bf8ce4a7598efd11ffbb1c" groups="bsl" />
   <project name="sigar" revision="b1718d5c99a2bd37d97fe2c96eb0fd33a06461af" groups="kv" />
   <project name="subjson" revision="9ad6776cafbffed50a08590b675a106102d61471" groups="bsl,kv" />
-  <project name="tlm" revision="76c96a26da454ff8b7267012b8ffdec1568d321e" upstream="8.0.4" dest-branch="8.0.4" groups="bsl,kv">
+  <project name="tlm" revision="9cbb1306e4abbe6e231b5a27974d01da31a6c141" upstream="8.0.5" dest-branch="8.0.5" groups="bsl,kv">
     <copyfile src="Build.sh" dest="Build.sh" />
     <copyfile src="GNUmakefile" dest="GNUmakefile" />
     <copyfile src="Makefile" dest="Makefile" />
