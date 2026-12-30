@@ -9,11 +9,11 @@
   
   <project name="HdrHistogram_c" path="third_party/HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" groups="kv" />
   <project name="analytics-dcp-client" path="analytics/java-dcp-client" revision="7c06968e53f2d40645d2db11ad51a3c9cc4e7cf4" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
-  <project name="asterixdb" path="analytics/asterixdb" revision="08597c3364089dea11db28fbbd6601f0f7d9b980" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
+  <project name="asterixdb" path="analytics/asterixdb" revision="4d9cf72ff11f2a2a7a76fb7df6c12b4b9e5363a9" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="selene" />
     <annotation name="PRODUCT" value="operational-insights" />
-    <annotation name="BLD_NUM" value="1245" />
+    <annotation name="BLD_NUM" value="1246" />
     <annotation name="VERSION" value="3.1.0" />
     <annotation name="SERVER_VERSION" value="8.0.6" />
     <annotation name="SERVER_BLD_NUM" value="8.0.6-7054" />
@@ -30,7 +30,7 @@
     <annotation name="MIN_SUPPORTED_COLUMNAR_PROVISIONED_COMPAT_VERSION" value="2.1.0" />
   </project>
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="c5b0f53dfb9b2771106ebc1c6bf8f9db29655de8" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
-  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="f444e34883d4dc933c809d7667a098c883f694ae" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
+  <project name="cbas-core" path="analytics" remote="couchbase-priv" revision="baeac8d696e45face9371281d99af57df4f93279" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
   <project name="cbas-ui" revision="cde6b74420c3ed2941ef51be47aec75257a753e5" upstream="morpheus" dest-branch="master" groups="notdefault,enterprise,analytics" />
   <project name="cbauth" path="goproj/src/github.com/couchbase/cbauth" revision="491d87071b8a3ead2e81c8216f68e4838f3b06cf" upstream="morpheus" dest-branch="morpheus" groups="backup" />
   <project name="cbsummary" path="goproj/src/github.com/couchbase/cbsummary" revision="4b185fb7d5f0e136755756b8cc3029ec64d51639" upstream="master" dest-branch="master" groups="bsl" />
@@ -39,14 +39,14 @@
   <project name="couchdb" revision="3cba52182f65d2e125dd9a7e8136509fdefc8c10" upstream="morpheus" dest-branch="unstable" />
   <project name="couchdbx-app" revision="f797baeb32ff473cec77dae36e239dd806afc519" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="couchstore" revision="21fad1f361c5e8884b6adbfe0ec2392ade80c84a" upstream="morpheus" dest-branch="morpheus" groups="kv" />
-  <project name="golang" remote="couchbaselabs" revision="75692dffa75b7e97468be344f161c290482bd399" upstream="main" dest-branch="main" groups="kv" />
+  <project name="golang" remote="couchbaselabs" revision="fe3db10c5e0e13a2be7f447ddfdcdbc1f110ae24" upstream="main" dest-branch="main" groups="kv" />
   <project name="goutils" path="goproj/src/github.com/couchbase/goutils" revision="50a63867412d55ae376416a1baf94126fdfb0609" upstream="morpheus" dest-branch="morpheus" groups="bsl" />
   <project name="gsl-lite" path="third_party/gsl-lite" remote="couchbasedeps" revision="e1c381746c2625a76227255f999ae9f14a062208" upstream="refs/tags/v0.38.1" dest-branch="refs/tags/v0.38.1" groups="kv" />
   <project name="kv_engine" revision="3422f7678d897061d72c8ded67ea4d55138b641b" upstream="morpheus" dest-branch="morpheus" groups="kv,bsl" />
   <project name="ns_server" revision="3275d8aca42c14700b7bb882e827f5ab9107db0f" upstream="morpheus" dest-branch="morpheus" groups="bsl" />
   <project name="phosphor" revision="df9f5319f138bbf973f98b8180c80f3c5f95a9d1" upstream="morpheus" dest-branch="morpheus" groups="bsl,kv" />
   <project name="platform" revision="29e0c85facc59761f8d6742eea80d32e5b01ac06" upstream="morpheus" dest-branch="morpheus" groups="bsl,kv" />
-  <project name="product-metadata" revision="bfc4281e61801a42ab8fb6ea7c4eb3fb5cf63a90" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="be8c0532fd46810ddb3dcbb00b24a86a02b74d49" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
   <project name="query-ui" revision="9c63c6f8fc0d53258fa16139818e558d39fcc4f0" upstream="morpheus" dest-branch="morpheus" groups="bsl" />
   <project name="sigar" revision="b1718d5c99a2bd37d97fe2c96eb0fd33a06461af" upstream="morpheus" dest-branch="morpheus" groups="kv" />
@@ -60,5 +60,5 @@
     <copyfile src="dot-clang-tidy" dest=".clang-tidy" />
     <copyfile src="third-party-CMakeLists.txt" dest="third_party/CMakeLists.txt" />
   </project>
-  <project name="voltron" remote="couchbase-priv" revision="b872aea8fd5743c833f73ffa9b1f910a246f194c" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="voltron" remote="couchbase-priv" revision="a0b42d0aea9fbe1290ced25f4757047ffe462a3b" upstream="master" dest-branch="master" groups="notdefault,packaging" />
 </manifest>
