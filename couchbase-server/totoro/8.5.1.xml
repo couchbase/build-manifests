@@ -9,13 +9,13 @@
   
   <project name="HdrHistogram_c" path="third_party/HdrHistogram_c" remote="couchbasedeps" revision="9ead6b88adbf8d6131e5ae7a3a699c477a3b4195" groups="kv" />
   <project name="analytics-dcp-client" path="analytics/java-dcp-client" revision="9cb6f6ee463b01f9462c6fbb8829a2fea3468891" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
-  <project name="asterixdb" path="analytics/asterixdb" revision="b302395305e5547985824048a4aebadc790d5d5c" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
+  <project name="asterixdb" path="analytics/asterixdb" revision="80e26c6ede3995e38af6b2d3e00e5f3713de4816" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
   <project name="backup" remote="couchbase-priv" revision="bddc5c0bcbad3f2448cc2d9d544609142fb41f66" upstream="totoro" dest-branch="totoro" groups="backup,notdefault,enterprise" />
   <project name="bhive" path="goproj/src/github.com/couchbase/bhive" remote="couchbase-priv" revision="d39f60cae5f747ec68c0b86e325d2ec019ae3a14" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
   <project name="build" path="cbbuild" revision="09ad83a7eda35936d4f5761e39445721428dc49d" upstream="master" dest-branch="master" groups="notdefault,build">
     <annotation name="RELEASE" value="totoro" />
     <annotation name="PRODUCT" value="couchbase-server" />
-    <annotation name="BLD_NUM" value="2088" />
+    <annotation name="BLD_NUM" value="2089" />
     <annotation name="VERSION" value="8.5.1" />
   </project>
   <project name="cbas" path="goproj/src/github.com/couchbase/cbas" remote="couchbase-priv" revision="0ba63cff2f8b697cd7f6141662fcaec76424af45" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise,analytics" />
@@ -41,7 +41,7 @@
   <project name="gocbcrypto" path="goproj/src/github.com/couchbase/gocbcrypto" remote="couchbase-priv" revision="9fb38d33fff00dcaaa154005309a277e09c6e469" upstream="totoro" dest-branch="totoro" />
   <project name="gocoverage" revision="9bb9cdea7e40df44f3f7ad1bc4a8e0f14f808f2a" upstream="main" dest-branch="main" />
   <project name="godbc" path="goproj/src/github.com/couchbase/godbc" revision="bd4312715e4f7b1b5dbc1b2138bdf9ac20f5791f" upstream="totoro" dest-branch="totoro" />
-  <project name="golang" remote="couchbaselabs" revision="fe3db10c5e0e13a2be7f447ddfdcdbc1f110ae24" upstream="main" dest-branch="main" groups="kv" />
+  <project name="golang" remote="couchbaselabs" revision="d9dbd31bc3447959af74392430ecbf6428ebc5d1" upstream="main" dest-branch="main" groups="kv" />
   <project name="gomemcached" path="goproj/src/github.com/couchbase/gomemcached" revision="247555647fd41cd68b7c4f835f0a50f3233f2b24" upstream="totoro" dest-branch="totoro" groups="backup" />
   <project name="gometa" path="goproj/src/github.com/couchbase/gometa" revision="d7595c649bfd905641e8d62df08ef6b66aacedf8" upstream="totoro" dest-branch="totoro" />
   <project name="goutils" path="goproj/src/github.com/couchbase/goutils" revision="e96fa260fef42508a5ef063dd149b9d8982c4486" upstream="totoro" dest-branch="totoro" groups="bsl" />
@@ -59,7 +59,7 @@
   <project name="phosphor" revision="8f2133839d299c3cf8bb8d15fd8dcdd06b3bd508" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
   <project name="plasma" path="goproj/src/github.com/couchbase/plasma" remote="couchbase-priv" revision="48a04d9b2698ae5a1f595850c3dc7c625d53406f" upstream="totoro" dest-branch="unstable" groups="notdefault,enterprise" />
   <project name="platform" revision="98a459cc99a7379efeb37c9b36968808fd5016b7" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
-  <project name="product-metadata" revision="1612feb9566e1d0dba954e1b7494bfbb50a87d3a" upstream="master" dest-branch="master" groups="notdefault,packaging" />
+  <project name="product-metadata" revision="60b738dc2ac8a7743adbf540386a494d2c000bf8" upstream="master" dest-branch="master" groups="notdefault,packaging" />
   <project name="product-texts" revision="ab8c95f00104a2146cf2e0db9d74b9b2e0eb29a5" upstream="master" dest-branch="master" />
   <project name="query" path="goproj/src/github.com/couchbase/query" revision="e139abb93c15f811974c7b5de8db7f551f90cf12" upstream="totoro" dest-branch="totoro" groups="bsl" />
   <project name="query-ee" path="goproj/src/github.com/couchbase/query-ee" remote="couchbase-priv" revision="210631ab4fff4e6b600d17d4af817cf29d2f7856" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
@@ -67,7 +67,7 @@
   <project name="server-ui" remote="couchbase-priv" revision="c184c46b2324fd2e1e6599aa6350e704985474e2" upstream="totoro" dest-branch="totoro" groups="notdefault,enterprise" />
   <project name="sigar" revision="5534f1b365477fa096aaf658800cc817b75d1135" upstream="totoro" dest-branch="totoro" groups="kv" />
   <project name="subjson" revision="1312322bf8a1ff219f80722a67a7f04a24c6f355" upstream="totoro" dest-branch="totoro" groups="bsl,kv" />
-  <project name="testrunner" revision="0b0d711e18696aa919fed63b8fef08408f195389" upstream="totoro" dest-branch="totoro" />
+  <project name="testrunner" revision="cae457b159cbb53f49bf8c79875bc8a8577c43b7" upstream="totoro" dest-branch="totoro" />
   <project name="tlm" revision="976797389d005d0e7452a8dcabc92ad289c0f0bd" upstream="totoro" dest-branch="totoro" groups="bsl,kv">
     <copyfile src="Build.sh" dest="Build.sh" />
     <copyfile src="GNUmakefile" dest="GNUmakefile" />
